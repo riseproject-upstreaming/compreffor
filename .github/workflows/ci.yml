@@ -51,13 +51,6 @@ jobs:
         build: ["*"]
         skip: ["cp38-* cp39-* cp314t-* pp*"]
         include:
-          # manylinux2014 for x86_64
-          - os: ubuntu-latest
-            arch: auto64
-            type: manylinux2014
-            build: "cp310-manylinux* cp311-manylinux* cp312-manylinux* cp313-manylinux* cp314-manylinux* pp311-manylinux*"
-            CIBW_MANYLINUX_X86_64_IMAGE: manylinux2014
-            CIBW_MANYLINUX_I686_IMAGE: manylinux2014
           # native arm64 Linux runner
           - os: ubuntu-24.04-arm
             arch: aarch64
